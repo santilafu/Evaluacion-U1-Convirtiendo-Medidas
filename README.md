@@ -67,7 +67,8 @@ Estas modificaciones mejoran la usabilidad y la coherencia visual del diseño.
 
 ## 🧩 Conclusión
 
-Aunque el ejercicio se pedía al final del tema, el proyecto se desarrolló **de forma anticipada** durante las primeras actividades, integrando todas las competencias desde el principio.  
+Aunque el ejercicio se pedía al final del tema, el proyecto se desarrolló **de forma anticipada** durante las primeras actividades, integrando todas las competencias desde el principio.
+El programa se puede ver en los repositorios de las Actividades 1 y 2.
 
 ---
 
